@@ -6,8 +6,6 @@
 }:
 {
   boot = {
-    kernelPackages = pkgs.linuxPackages_latest;
-
     # support a wide number of filesystems
     supportedFilesystems = [
       "bcachefs"
