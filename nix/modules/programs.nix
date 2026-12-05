@@ -120,13 +120,13 @@
         croc
         curl
         dnsutils
-        dsniff
         ethtool
         fping
         hping
         iperf3
         ipcalc
         ipmitool
+        iproute2
         iptstate
         iw
         lftp
