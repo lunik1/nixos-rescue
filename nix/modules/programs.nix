@@ -110,7 +110,6 @@
         mokutil
         ms-sys
         os-prober
-        refind
 
         # networking
         arp-scan
